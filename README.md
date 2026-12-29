@@ -163,6 +163,12 @@ Get-Content .\SHA256SUMS.txt
 - The `cargo-fuzz` target builds but did not run on the author's Windows PC. The test with randomly
   damaged profiles stands in for it
 
+## Support
+
+icc2lut is free and open source. If your grading monitor now shows the colour you asked for, you can buy its maker a coffee.
+
+**[♡ Sponsor on GitHub](https://github.com/sponsors/dostevskii)**
+
 ## License
 
 © 2026 John HB / FRAMEWORKS
@@ -322,6 +328,12 @@ Get-Content .\SHA256SUMS.txt
 - `icc2lut.exe`에는 코드 서명이 없어 처음 실행할 때 Windows가 경고할 수 있습니다
 - `cargo-fuzz` 대상은 빌드되지만 제작자의 Windows PC에서 실행되지 않았습니다. 무작위로 망가뜨린
   프로파일 시험으로 대신했습니다
+
+## 후원
+
+icc2lut은 무료 오픈소스입니다. 그레이딩 모니터의 색을 맞추는 데 도움이 되었다면 만든 사람에게 커피 한 잔을 후원해 주세요.
+
+**[♡ GitHub에서 후원하기](https://github.com/sponsors/dostevskii)**
 
 ## 라이선스
 
