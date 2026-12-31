@@ -167,7 +167,7 @@ Get-Content .\SHA256SUMS.txt
 
 icc2lut is free and open source. If your grading monitor now shows the colour you asked for, you can buy its maker a coffee.
 
-**[♡ Sponsor on GitHub](https://github.com/sponsors/frwks-studio)**
+**[♡ Sponsor on GitHub](https://github.com/sponsors/frwks-studio)** · **[☕ Buy Me a Coffee](https://buymeacoffee.com/frwks.studio)**
 
 ## License
 
@@ -333,7 +333,7 @@ Get-Content .\SHA256SUMS.txt
 
 icc2lut은 무료 오픈소스입니다. 그레이딩 모니터의 색을 맞추는 데 도움이 되었다면 만든 사람에게 커피 한 잔을 후원해 주세요.
 
-**[♡ GitHub에서 후원하기](https://github.com/sponsors/frwks-studio)**
+**[♡ GitHub에서 후원하기](https://github.com/sponsors/frwks-studio)** · **[☕ Buy Me a Coffee에서 후원하기](https://buymeacoffee.com/frwks.studio)**
 
 ## 라이선스
 
